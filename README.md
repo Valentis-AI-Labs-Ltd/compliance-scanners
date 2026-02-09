@@ -64,6 +64,14 @@ Each scanner produces a structured report with:
 - Relevant regulatory control mappings (e.g., HIPAA 164.312(a)(1))
 - Remediation recommendations
 
+## Disclaimer
+
+> **These scanners are for guidance only and do not replace professional compliance audits.**
+>
+> Using these tools does **not** certify, register, or qualify you for compliance with any regulatory framework. AI can and does make mistakes - scan results may contain false positives, false negatives, or incomplete analysis. Always consult qualified compliance professionals, legal counsel, and certified auditors for actual compliance needs.
+>
+> See [DISCLAIMER.md](DISCLAIMER.md) for full details.
+
 ## Contributing
 
 Contributions are welcome! If you've built a scanner for a standard not yet covered, feel free to open a PR.
