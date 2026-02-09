@@ -1,0 +1,16 @@
+# Project: Compliance Scanner Directives
+
+This repository contains Claude Code directive files for automated compliance scanning.
+
+## Repository Structure
+
+- `scanners/` - All compliance scanner directive files
+- `README.md` - Project overview and usage instructions
+
+## Guidelines
+
+- Each scanner in `scanners/` is a standalone directive. Do not merge scanners together.
+- Scanner directives should be self-contained - a user should be able to copy-paste a single file and have a fully functional scanner.
+- When editing scanners, preserve the structured report output format (severity ratings, control mappings, remediation steps).
+- Do not remove or weaken detection patterns. New patterns should be additive.
+- Keep version numbers and "Last Updated" dates current when modifying scanners.
